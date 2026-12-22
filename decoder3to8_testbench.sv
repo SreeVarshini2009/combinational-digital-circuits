@@ -8,7 +8,7 @@ initial begin
 	for(i=0;i<8;i=i+1)begin
 	   a=i;
 	   #10;
-	   $display("input=%b output=&b",a,y);
+		$display("input=%b output=%b",a,y);
 	end
        $finish;
       end
